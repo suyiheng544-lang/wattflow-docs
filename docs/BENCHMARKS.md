@@ -169,3 +169,36 @@ Aero track TT setup ($\mathrm{CdA} = 0.240\text{ m}^2$, smooth indoor surface, 2
 | **400 W** | 49.15 km (18.31 s) | **52.86 km** (17.03 s) | **+3.71 km** | 59×14 (113″) |
 | **440 W** | 50.82 km (17.71 s) | **54.67 km** (16.46 s) | **+3.85 km** | 61×14 (117″) |
 | **480 W** | 52.39 km (17.18 s) | **56.36 km** (15.97 s) | **+3.97 km** | 63×14 (121″) |
+
+---
+
+## 11. Route Difficulty Index & Multi-W/kg Finish Times (70 kg Rider)
+
+Interactive tool: [wattflow.cc/cycling-route-difficulty-calculator/](https://wattflow.cc/cycling-route-difficulty-calculator/)
+
+Computed for a 70 kg rider on a 7.8 kg bike (hoods, zero wind) across distance, elevation gain, mean altitude air density, and surface roughness, with total mechanical work (kJ) shown at 4.0 W/kg (280 W):
+
+| Route Archetype | Difficulty Index (Cat) | 3.0 W/kg (210 W) | 4.0 W/kg (280 W) | 5.0 W/kg (350 W) | Work @ 4.0 W/kg |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Flat Harbor Crit (26 km / +120 m)** | **14/100** (Flat) | 48m | **42m** | 39m | 713 kJ |
+| **Coastal Rolling Classic (48 km / +640 m)** | **42/100** (Cat 3) | 1h 39m | **1h 26m** | 1h 17m | 1,443 kJ |
+| **Rough Cobble Sectors (46 km / +420 m)** | **47/100** (Cat 3 Rough) | 1h 31m | **1h 20m** | 1h 12m | 1,343 kJ |
+| **High-Desert Cat 1 (38 km / +945 m, 1,200 m alt)** | **59/100** (Cat 1) | 1h 32m | **1h 17m** | 1h 07m | 1,287 kJ |
+| **Alpine Summit Finish (44 km / +1,280 m, 1,500 m alt)** | **79/100** (HC) | 1h 53m | **1h 33m** | 1h 21m | 1,565 kJ |
+| **Twin-Pass Spire Epic (48 km / +1,540 m, 1,750 m alt)** | **95/100** (HC+) | 2h 09m | **1h 45m** | 1h 31m | 1,769 kJ |
+
+---
+
+## 12. 8-Week Banister PMC Cycling Training Templates (CTL / ATL / TSB)
+
+Interactive tool: [wattflow.cc/cycling-training-plan-builder/](https://wattflow.cc/cycling-training-plan-builder/)
+
+Solved daily with Banister's exponential impulse-response equations ($\tau_{\text{CTL}} = 42\text{ d}$, $\tau_{\text{ATL}} = 7\text{ d}$, $\mathrm{TSB} = \mathrm{CTL} - \mathrm{ATL}$) starting from $\mathrm{CTL} = 40 / \mathrm{ATL} = 40$ across a 3:1 load-recovery progression and a 7-day final race taper:
+
+| 8-Week Template (Start CTL 40) | Peak Weekly TSS | Peak CTL | Min Build TSB | Race-Day CTL / TSB |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aerobic Base Builder (5 h/wk)** | 410 TSS | **47** | −15 | **43 (+8 Fresh)** |
+| **Gran Fondo Endurance (7 h/wk)** | 540 TSS | **57** | −23 | **53 (+7 Fresh)** |
+| **Alpine Climbing Block (8 h/wk)** | 610 TSS | **63** | −28 | **59 (+7 Fresh)** |
+| **Criterium & VO2 Peak (9 h/wk)** | 660 TSS | **67** | −31 | **63 (+7 Fresh)** |
+| **Time Trial / Hour Peak (10 h/wk)** | 720 TSS | **72** | −35 | **67 (+7 Fresh)** |
