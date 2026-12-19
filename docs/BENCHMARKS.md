@@ -32,10 +32,10 @@ Interactive tool: [wattflow.cc/cycling-drafting-calculator/](https://wattflow.cc
 
 | Speed | Solo (Hoods) | 2nd Wheel | 5-Rider Rotating | 20-Rider Peloton |
 | :--- | :--- | :--- | :--- | :--- |
-| **30 km/h** | 142 W | 103 W (−27%) | 105 W (−26%) | 68 W (−52%) |
-| **35 km/h** | 214 W | 152 W (−29%) | 156 W (−27%) | 97 W (−55%) |
-| **40 km/h** | 309 W | 217 W (−30%) | 222 W (−28%) | 135 W (−56%) |
-| **45 km/h** | 429 W | 298 W (−31%) | 306 W (−29%) | 181 W (−58%) |
+| **30 km/h** | 142 W | 102 W (−28%) | 104 W (−27%) | 61 W (−57%) |
+| **35 km/h** | 214 W | 151 W (−29%) | 154 W (−28%) | 87 W (−59%) |
+| **40 km/h** | 309 W | 215 W (−30%) | 219 W (−29%) | 119 W (−61%) |
+| **45 km/h** | 429 W | 296 W (−31%) | 302 W (−30%) | 159 W (−63%) |
 
 ---
 
@@ -80,3 +80,21 @@ Interactive tool: [wattflow.cc/cycling-cda-calculator/](https://wattflow.cc/cycl
 | Standard drops + race kit + 45 mm rims | **0.308 m²** | 295 W | 37.7 km/h |
 | Aero hoods + aero helmet/frame + 60 mm rims | **0.258 m²** | 252 W | 39.9 km/h |
 | Aero hoods + TT helmet + aero frame + 65 mm + overshoes + 36 cm bar | **0.245 m²** | 241 W | 40.6 km/h |
+
+---
+
+## 6. Headwind, Crosswind & Yaw Angle Impact (Flat Asphalt)
+
+Interactive tool: [wattflow.cc/cycling-wind-calculator/](https://wattflow.cc/cycling-wind-calculator/)
+
+| Wind Condition | Speed @ 200 W | Speed @ 300 W | Power @ 35 km/h | Yaw @ 35 km/h | 65 mm vs 45 mm Rim |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Calm (0 km/h)** | 34.1 km/h | 39.6 km/h | 214 W | 0.0° | −3 W |
+| **10 km/h Headwind (0°)** | 28.2 km/h | 33.5 km/h | 334 W | 0.0° | −4 W |
+| **20 km/h Headwind (0°)** | 22.9 km/h | 28.0 km/h | 484 W | 0.0° | −6 W |
+| **30 km/h Headwind (0°)** | 18.4 km/h | 23.2 km/h | 663 W | 0.0° | −9 W |
+| **20 km/h Cross-Head (45°)** | 25.3 km/h | 30.6 km/h | 403 W | 16.1° | −9 W |
+| **20 km/h Crosswind (90°)** | 32.1 km/h | 37.8 km/h | 247 W | 29.7° | −3 W |
+| **20 km/h Tailwind (180°)** | 47.8 km/h | 53.3 km/h | 64 W | 0.0° | 0 W |
+
+*Note: On a 40 km out-and-back ride at steady 200 W in a 20 km/h wind (22.9 km/h headwind leg + 47.8 km/h tailwind leg), harmonic average speed drops to **31.0 km/h** — 3.1 km/h slower than calm air.*

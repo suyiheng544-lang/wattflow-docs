@@ -40,14 +40,25 @@ Where:
 | **Overshoes / bottles** | Yes/No · 0–2 bottles | Overshoes −0.003 m²; each bottle +0.0012 to +0.0016 m² | [6] |
 | **Tire type & surface** | Race / endurance · fresh asphalt to gravel | Crr baseline 0.0029 / 0.0041; surface factor 1.0× to 3.2×; breakpoint 7.2 → 3.2 bar | [13][14][15][16] |
 | **Drivetrain** | Good / fair / poor | $\eta$ = 97.6% / 95.8% / 93.5% | [1][12][17] |
-| **Altitude & weather** | Altitude, temp, humidity, wind | Air density $\rho$ (≈18% lower at 2,000 m); Crr rises ~1% per °C colder | [18] |
+| **Altitude & weather** | Altitude, temp, humidity, wind, rain | Air density $\rho$ (≈18% lower at 2,000 m); Crr rises ~1% per °C colder; wet roads add Crr ×1.05, un-drafted spray drag ($k_{\text{spray}} = 0.20$), and cornering grip factor 0.62× | [18] |
 | **Drafting** | Solo / peloton / rotating paceline | Apparent-wind wake superposition: trailing −30–40%, deep peloton −60–75% aero drag | [23]–[28] |
 
 > **Accuracy note**: Individual bike fit and posture nuances can shift real-world CdA by roughly ±10%. WattFlow is designed for comparing setups, pacing climbs, optimizing tire pressure, and quantifying relative watt savings.
 
 ---
 
-## 3. References (28 Peer-Reviewed & Empirical Sources)
+## 3. AI Peloton Race Lab Simulation Model (`/race-beta/`)
+
+WattFlow's interactive 3D Race Lab extends the steady-state power equation into a real-time 30-rider dynamic peloton simulator across 6 original multi-terrain courses (`Harborfront Crit`, `Crestline Punch`, `Riviera Coast Classic`, `Gale Causeway`, `Oldstone Sectors`, `Skyline Summit`):
+
+- **Critical Power ($CP$) & Anaerobic Work Capacity ($W'$) Physiology**: Models real-time $W'$ depletion above $CP$ and exponential Skiba-style recovery below $CP$, with cumulative durability decay, redline blowup throttling, and 6 effort zones (`Z1`–`Z6`).
+- **Cornering Grip Envelope & Braking Clamp**: Each course turn enforces a lateral friction speed limit $v_{\max} = \sqrt{\mu g R}$ scaled by surface (asphalt vs. cobblestones $\mu = 0.48$), road wetness ($0.62\times$), and rider cornering skill — excess pedaling above the clamp is tracked as wasted corner energy.
+- **Dynamic Apparent-Wind Drafting & Echelons**: Every rider evaluates multi-rider wake shelter in the local apparent-wind coordinate frame; strong crosswinds trigger diagonal echelon staggering, gutter exposure, and team lead-out trains.
+- **Hardware & Telemetry Interoperability**: Supports virtual power racing, Web Bluetooth smart trainers and sensors (`FTMS`, `CPS`, `CSC`, `HRS`) with 0-RPM corner flywheel cutoff, and standard FIT v2.0 binary activity exports (GPS, elevation, power, cadence, heart rate, temperature, normalized power, TSS, IF, and automatic laps).
+
+---
+
+## 4. References (28 Peer-Reviewed & Empirical Sources)
 
 1. Martin, J. C., Milliken, D. L., Cobb, J. E., McFadden, K. L., & Coggan, A. R. (1998). Validation of a mathematical model for road cycling power. *Journal of Applied Biomechanics*, 14(3), 276–291.
 2. Bassett, D. R., Kyle, C. R., Passfield, L., Broker, J. P., & Burke, E. R. (1999). Comparing cycling world hour records, 1967–1996: modeling with empirical data. *Medicine & Science in Sports & Exercise*, 31(11), 1665–1676.

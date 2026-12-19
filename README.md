@@ -24,6 +24,8 @@ English | [简体中文](./README.zh-CN.md)
 | **Cycling CdA & Aerodynamic Drag Calculator** | [wattflow.cc/cycling-cda-calculator/](https://wattflow.cc/cycling-cda-calculator/) | [中文版](https://wattflow.cc/zh-cn/cycling-cda-calculator/) |
 | **Climbing Power, W/kg & VAM Calculator** | [wattflow.cc/climbing-power-calculator/](https://wattflow.cc/climbing-power-calculator/) | [中文版](https://wattflow.cc/zh-cn/climbing-power-calculator/) |
 | **Watts to Speed Chart (100W – 450W)** | [wattflow.cc/watts-to-speed/](https://wattflow.cc/watts-to-speed/) | [中文版](https://wattflow.cc/zh-cn/watts-to-speed/) |
+| **Wind, Headwind & Crosswind Yaw Calculator** | [wattflow.cc/cycling-wind-calculator/](https://wattflow.cc/cycling-wind-calculator/) | [中文版](https://wattflow.cc/zh-cn/cycling-wind-calculator/) |
+| **3D AI Peloton Race Lab (Watch & Ride)** | [wattflow.cc/race-beta/](https://wattflow.cc/race-beta/) | [中文版](https://wattflow.cc/race-beta/?lang=zh-CN) |
 
 **Available in 10 Languages**:
 [English](https://wattflow.cc/) · [简体中文](https://wattflow.cc/zh-cn/) · [繁體中文](https://wattflow.cc/zh-tw/) · [日本語](https://wattflow.cc/ja/) · [한국어](https://wattflow.cc/ko/) · [Español](https://wattflow.cc/es/) · [Français](https://wattflow.cc/fr/) · [Deutsch](https://wattflow.cc/de/) · [Português](https://wattflow.cc/pt/) · [Русский](https://wattflow.cc/ru/)
@@ -32,12 +34,12 @@ English | [简体中文](./README.zh-CN.md)
 
 ## ✨ What Makes WattFlow Different
 
-- **Field-Validated Cycling Physics**: Built on the **Martin et al. (1998)** steady-state road cycling power equation ($R^2 = 0.97$, SEE = 2.7 W) and 28 peer-reviewed cycling aerodynamics, rolling resistance, drivetrain, and drafting studies.
-- **Live Interactive 3D Rider**: Watch a cartoon 3D cyclist (and multi-rider pelotons / rotating pacelines) update in real time with your riding posture, helmet, frame, rim depth, wind direction, road surface, and weather.
+- **Field-Validated Cycling Physics**: Built on the **Martin et al. (1998)** steady-state road cycling power equation ($R^2 = 0.97$, SEE = 2.7 W) and 28 peer-reviewed cycling aerodynamics, rolling resistance, drivetrain, and drafting studies — including wet-road rolling & un-drafted spray drag.
+- **Live Interactive 3D Rider & Interactive Curves**: Watch a 3D cyclist (and multi-rider pelotons / rotating pacelines) update in real time with your riding posture, helmet, frame, rim depth, wind direction, road surface, and weather — alongside interactive Power-vs-Speed / Gradient curves and 1-click Setup A vs B comparisons.
 - **Peloton, Paceline & Crosswind Echelon Drafting**: Simulates wake shelter in the apparent-wind frame — including echelon formation in crosswinds and riders pushed to the gutter.
 - **Breakpoint Tire Pressure & 105% Wheel Rule**: Models casing hysteresis plus real-road vibration (impedance) losses above the breakpoint pressure, and checks rim/tire width against the Rule of 105.
-- **Free-Watt Tips & Shareable Setups**: Instantly shows which equipment or posture changes save the most watts and lets you copy a direct link to your exact setup.
-- **Metric & US/Imperial Units**: Switch globally or customize individual quantities (km/h, mph, bar, psi, kg, lb, m, ft, kJ, kcal).
+- **Built-In 3D AI Peloton Race Lab**: Watch emergent 30-rider AI tactics or ride yourself (keyboard virtual power or Web Bluetooth FTMS/CPS/CSC/HRS smart trainers & sensors with 0-RPM corner cutoff) across 6 original multi-terrain courses (`Harborfront Crit`, `Crestline Punch`, `Riviera Coast Classic`, `Gale Causeway`, `Oldstone Sectors`, `Skyline Summit`) with CP/W' anaerobic balance physiology, cornering grip limits, live Broadcast HUD / Analytics, and standard `.FIT` activity export.
+- **Free-Watt Tips, Shareable Setups & 10 Languages**: Instantly ranks which equipment or posture changes save the most watts, copies compact direct setup links, and supports 10 full languages plus Metric & US/Imperial units.
 
 ---
 
@@ -54,7 +56,7 @@ Baseline rider: **175 cm / 70 kg**, **7.8 kg** road bike, **28 mm** race tires (
 | **250 W** | 37.1 km/h (23.0 mph) | 37.7 km/h | 39.8 km/h | 18.8 km/h (942 m/h) |
 | **300 W** | 39.6 km/h (24.6 mph) | 40.3 km/h | 42.6 km/h | 21.8 km/h (1090 m/h) |
 | **350 W** | 41.8 km/h (26.0 mph) | 42.6 km/h | 45.0 km/h | 24.5 km/h (1225 m/h) |
-| **400 W** | 43.9 km/h (27.3 mph) | 44.6 km/h | 47.2 km/h | — |
+| **400 W** | 43.9 km/h (27.3 mph) | 44.6 km/h | 47.2 km/h | 27.0 km/h (1349 m/h) |
 
 *\*Aero setup = forearms flat on hoods, aero road helmet, aero frame, 60 mm deep wheels.*
 
@@ -62,12 +64,12 @@ Baseline rider: **175 cm / 70 kg**, **7.8 kg** road bike, **28 mm** race tires (
 
 | Speed | Solo (Hoods) | 2nd Wheel | 5-Rider Rotating | 20-Rider Peloton |
 | :--- | :--- | :--- | :--- | :--- |
-| **30 km/h** | 142 W | 103 W (−27%) | 105 W (−26%) | 68 W (−52%) |
-| **35 km/h** | 214 W | 152 W (−29%) | 156 W (−27%) | 97 W (−55%) |
-| **40 km/h** | 309 W | 217 W (−30%) | 222 W (−28%) | 135 W (−56%) |
-| **45 km/h** | 429 W | 298 W (−31%) | 306 W (−29%) | 181 W (−58%) |
+| **30 km/h** | 142 W | 102 W (−28%) | 104 W (−27%) | 61 W (−57%) |
+| **35 km/h** | 214 W | 151 W (−29%) | 154 W (−28%) | 87 W (−59%) |
+| **40 km/h** | 309 W | 215 W (−30%) | 219 W (−29%) | 119 W (−61%) |
+| **45 km/h** | 429 W | 296 W (−31%) | 302 W (−30%) | 159 W (−63%) |
 
-👉 See full charts (Climbing W/kg & VAM, Tire Pressure & Crr, CdA Setups, Headwind Speed) in **[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**.
+👉 See full charts (Climbing W/kg & VAM, Tire Pressure & Crr, CdA Setups, Wind & Crosswind Yaw) in **[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**.
 
 ---
 
