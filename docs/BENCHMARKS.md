@@ -98,3 +98,38 @@ Interactive tool: [wattflow.cc/cycling-wind-calculator/](https://wattflow.cc/cyc
 | **20 km/h Tailwind (180°)** | 47.8 km/h | 53.3 km/h | 64 W | 0.0° | 0 W |
 
 *Note: On a 40 km out-and-back ride at steady 200 W in a 20 km/h wind (22.9 km/h headwind leg + 47.8 km/h tailwind leg), harmonic average speed drops to **31.0 km/h** — 3.1 km/h slower than calm air.*
+
+---
+
+## 7. Variable Iso-NP Course Pacing vs. Constant Power (250 W NP)
+
+Interactive tool: [wattflow.cc/gpx-pacing-calculator/](https://wattflow.cc/gpx-pacing-calculator/)
+
+Every scenario below holds an identical **250.0 W Normalized Power** ($P^4$-weighted physiological cost) for a 70 kg rider on hoods:
+
+| Course Scenario (250 W NP) | Steady 250 W | Optimal Iso-NP | Target Power Range | Free Time Saved |
+| :--- | :--- | :--- | :--- | :--- |
+| **40 km Flat Calm TT** | 64.8 min | 64.8 min | 250–250 W | 0 s |
+| **40 km Out-and-Back (20 km/h wind)** | 70.5 min | 70.2 min | 223–261 W | **−17 s** |
+| **25 km Rolling Hills (±4%)** | 48.7 min | 47.6 min | 172–269 W | **−65 s** |
+| **22 km Punchy Ridge (+8% / −4.5%)** | 50.1 min | 48.8 min | 149–285 W | **−74 s** |
+| **35 km Valley + 7% Climb + Descent** | 78.8 min | 77.2 min | 142–283 W | **−95 s** |
+
+---
+
+## 8. Wheel Depth & 105% Rule Across 0°–20° Apparent Yaw (40 km/h)
+
+Interactive tool: [wattflow.cc/aero-yaw-wind-tunnel/](https://wattflow.cc/aero-yaw-wind-tunnel/)
+
+Effective $\mathrm{CdA}(\beta)$ and required wattage at 40 km/h ground speed (70 kg rider, hoods, 90° crosswind scaled to exact apparent yaw):
+
+| Wheel / Tire Pairing | 105% Ratio | 0° Yaw | 10° Yaw | 15° Yaw | 20° Yaw |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **30 mm Climber (28 ext / 28c)** | 0.96 | 0.330 (313 W) | 0.329 (316 W) | 0.330 (323 W) | 0.332 (333 W) |
+| **50 mm All-Round (30 ext / 28c)** | 1.00 | 0.323 (307 W) | 0.318 (307 W) | 0.318 (313 W) | 0.321 (323 W) |
+| **65 mm Narrow (24 ext / 28c)** | 0.87 | 0.324 (308 W) | 0.318 (307 W) | 0.318 (312 W) | 0.321 (322 W) |
+| **65 mm Wide (32 ext / 28c)** | 1.04 | 0.319 (304 W) | 0.313 (302 W) | 0.313 (308 W) | 0.316 (318 W) |
+| **65 mm Aero-Matched (30 ext / 25c)** | 1.11 ✓ | 0.318 (304 W) | 0.311 (302 W) | **0.311 (307 W)** | 0.314 (317 W) |
+| **80 mm TT Deep (30 ext / 25c)** | 1.11 ✓ | 0.316 (302 W) | 0.309 (300 W) | **0.308 (305 W)** | 0.311 (315 W) |
+
+*Note: Pairing a 28 mm tire with an older narrow 24 mm 65 mm rim (ratio 0.87) loses 4–5 W compared with a wide modern rim, erasing the depth gain over a wide 50 mm wheelset.*

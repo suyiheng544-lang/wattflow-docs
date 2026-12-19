@@ -23,6 +23,8 @@
 | **爬坡功率、功体比 W/kg 与 VAM 计算器** | [wattflow.cc/zh-cn/climbing-power-calculator/](https://wattflow.cc/zh-cn/climbing-power-calculator/) | [English](https://wattflow.cc/climbing-power-calculator/) |
 | **100W – 450W 功率换算速度速查器** | [wattflow.cc/zh-cn/watts-to-speed/](https://wattflow.cc/zh-cn/watts-to-speed/) | [English](https://wattflow.cc/watts-to-speed/) |
 | **顶风顺风与侧风偏航角计算器** | [wattflow.cc/zh-cn/cycling-wind-calculator/](https://wattflow.cc/zh-cn/cycling-wind-calculator/) | [English](https://wattflow.cc/cycling-wind-calculator/) |
+| **GPX 赛道等 NP 配速规划器** | [wattflow.cc/zh-cn/gpx-pacing-calculator/](https://wattflow.cc/zh-cn/gpx-pacing-calculator/) | [English](https://wattflow.cc/gpx-pacing-calculator/) |
+| **气动偏航角与 3D 风洞实验室** | [wattflow.cc/zh-cn/aero-yaw-wind-tunnel/](https://wattflow.cc/zh-cn/aero-yaw-wind-tunnel/) | [English](https://wattflow.cc/aero-yaw-wind-tunnel/) |
 | **3D AI 虚拟公路赛实验室（观战 / 亲自上阵）** | [wattflow.cc/race-beta/?lang=zh-CN](https://wattflow.cc/race-beta/?lang=zh-CN) | [English](https://wattflow.cc/race-beta/) |
 
 ---
@@ -30,10 +32,10 @@
 ## ✨ 核心特色
 
 - **28 篇文献验证的物理模型**：以 Martin 等（1998）场地实测验证的公路骑行功率方程（$R^2 = 0.97$，标准误 2.7 W）为核心，涵盖海拔气压、湿空气密度、风阻面积 CdA、滚阻 Crr、雨雾喷溅阻力、传动效率 η 与视风偏航角。
-- **实时联动 3D 车手、交互曲线与 A/B 对比**：调整身高体重、骑行姿势、头盔、车架、轮组框高、风向天气或大集团编队时，3D 车手与队形即时同步变化；支持交互式功率-速度/坡度曲线和一键方案 A vs B 对比实验。
+- **实时联动 3D 车手、3D 风洞与性能实验室**：调整身高体重、骑行姿势、头盔、车架、轮组框高、风向天气或大集团编队时，3D 车手与队形即时同步变化；内置 **3D 气动风洞实验室**（0°–20° 偏航角扫描与 105% 法则检验）、**GPX 赛道等 NP 配速实验室**（导出把立配速贴纸与 CSV）、交互式功率-速度/坡度曲线及一键方案 A vs B 对比实验。
 - **大集团 / 拉火车 / 侧风梯队跟车模拟**：在视风坐标系中叠加尾流遮蔽，标定自 Kyle (1979) 与 Blocken 等 (2013, 2018) 的风洞与 CFD 研究。
 - **临界胎压推荐与 105% 轮组法则**：结合 Grappe 胎体滞后与 SILCA / Anhalt 实路颠簸损失模型，避免“胎压越硬越慢”；同时实时检测轮圈外宽与实测胎宽是否满足 105% 法则。
-- **内置 3D AI 虚拟公路赛场**：支持实时观战 30 人 AI 大集团战术博弈，或使用虚拟功率 / 蓝牙智能骑行台与传感器（FTMS / CPS / CSC / HRS，支持 0 RPM 弯道断功）亲自挑战 6 条原创赛道（海港绕圈、脊线短陡坡、蔚蓝海岸、疾风长堤、古石石板路、云巅山顶终点），完整模拟 CP/W' 厌氧火柴槽、弯道抓地限速与标准 `.FIT` 活动导出。
+- **内置 3D AI 虚拟公路赛场**：支持实时观战 30 人 AI 大集团战术博弈，或使用虚拟功率、手柄及蓝牙智能骑行台与传感器（FTMS / CPS / CSC / HRS，支持 0 RPM 弯道断功）亲自挑战 7 条原创赛道（海港绕圈、脊线短陡坡、蔚蓝海岸、疾风长堤、古石石板路、云巅山顶终点、红岩峡谷古典赛）；内置 6 赛段迷你大环赛四色领骑衫、3D 全息幽灵配速兔、10 语言车队总监无线电、`.ZWO`/`.MRC` 结构化 ERG 间歇课表、赛中动态天气阵面与 `.FIT` / TCX / CSV 遥测导出。
 - **一键省瓦建议、10 种语言 & 配置直链**：自动对比每项装备或姿势能省下多少瓦、快多少秒，支持 10 种语言、公制/美制单位及一键分享配置。
 
 ---
@@ -64,7 +66,7 @@
 | **40 km/h** | 309 W | 215 W (−30%) | 219 W (−29%) | 119 W (−61%) |
 | **45 km/h** | 429 W | 296 W (−31%) | 302 W (−30%) | 159 W (−63%) |
 
-👉 查看完整爬坡 W/kg、胎压、CdA 与顶风/侧风偏航角数据表：**[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**  
+👉 查看完整爬坡 W/kg、胎压、CdA、顶风/侧风偏航角、等 NP 配速与高框轮组偏航角数据表：**[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**  
 👉 查看物理方程、AI 赛场模型与 28 篇参考文献：**[docs/PHYSICS_MODEL.md](./docs/PHYSICS_MODEL.md)**
 
 ---

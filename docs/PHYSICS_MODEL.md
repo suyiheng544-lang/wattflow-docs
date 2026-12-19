@@ -47,18 +47,25 @@ Where:
 
 ---
 
-## 3. AI Peloton Race Lab Simulation Model (`/race-beta/`)
+## 3. Iso-NP Course Pacing & 3D Aero Yaw Wind Tunnel
 
-WattFlow's interactive 3D Race Lab extends the steady-state power equation into a real-time 30-rider dynamic peloton simulator across 6 original multi-terrain courses (`Harborfront Crit`, `Crestline Punch`, `Riviera Coast Classic`, `Gale Causeway`, `Oldstone Sectors`, `Skyline Summit`):
-
-- **Critical Power ($CP$) & Anaerobic Work Capacity ($W'$) Physiology**: Models real-time $W'$ depletion above $CP$ and exponential Skiba-style recovery below $CP$, with cumulative durability decay, redline blowup throttling, and 6 effort zones (`Z1`–`Z6`).
-- **Cornering Grip Envelope & Braking Clamp**: Each course turn enforces a lateral friction speed limit $v_{\max} = \sqrt{\mu g R}$ scaled by surface (asphalt vs. cobblestones $\mu = 0.48$), road wetness ($0.62\times$), and rider cornering skill — excess pedaling above the clamp is tracked as wasted corner energy.
-- **Dynamic Apparent-Wind Drafting & Echelons**: Every rider evaluates multi-rider wake shelter in the local apparent-wind coordinate frame; strong crosswinds trigger diagonal echelon staggering, gutter exposure, and team lead-out trains.
-- **Hardware & Telemetry Interoperability**: Supports virtual power racing, Web Bluetooth smart trainers and sensors (`FTMS`, `CPS`, `CSC`, `HRS`) with 0-RPM corner flywheel cutoff, and standard FIT v2.0 binary activity exports (GPS, elevation, power, cadence, heart rate, temperature, normalized power, TSS, IF, and automatic laps).
+- **Iso-NP Variable Power Optimizer (`/gpx-pacing-calculator/`)**: Parses local `.gpx` routes entirely client-side, smooths elevation noise, and solves for the fastest segment-by-segment power distribution under a fixed **Normalized Power** constraint ($\mathrm{NP} = (\frac{1}{T}\int P(t)^4\,dt)^{1/4}$), pushing harder on steep slow climbs/headwinds and easing on high-speed descents where aerodynamic drag scales with $v^3$.
+- **Apparent-Wind Yaw Sweep & 105% Rule (`/aero-yaw-wind-tunnel/`)**: Evaluates $\mathrm{CdA}(\beta)$ from $-20^\circ$ to $+20^\circ$ apparent yaw alongside real-time 3D CFD-style streamlines, Karman wake vortices, deep-rim sail-effect thrust, and the Poertner 105% external-rim-to-mounted-tire width check.
 
 ---
 
-## 4. References (28 Peer-Reviewed & Empirical Sources)
+## 4. AI Peloton Race Lab Simulation Model (`/race-beta/`)
+
+WattFlow's interactive 3D Race Lab extends the steady-state power equation into a real-time 30-rider dynamic peloton simulator across 7 original multi-terrain courses (`Harborfront Crit`, `Crestline Punch`, `Riviera Coast Classic`, `Gale Causeway`, `Oldstone Sectors`, `Skyline Summit`, `Crimson Mesa Canyon`):
+
+- **Critical Power ($CP$) & Anaerobic Work Capacity ($W'$) Physiology**: Models real-time $W'$ depletion above $CP$ and exponential Skiba-style recovery below $CP$, with cumulative durability decay, redline blowup throttling, and 6 effort zones (`Z1`–`Z6`).
+- **Cornering Grip Envelope & Braking Clamp**: Each course turn enforces a lateral friction speed limit $v_{\max} = \sqrt{\mu g R}$ scaled by surface (asphalt vs. cobblestones $\mu = 0.48$), road wetness ($0.62\times$), and rider cornering skill — excess pedaling above the clamp is tracked as wasted corner energy.
+- **Dynamic Apparent-Wind Drafting, Weather Fronts & Echelons**: Every rider evaluates multi-rider wake shelter in the local apparent-wind coordinate frame; strong crosswinds trigger diagonal echelon staggering, gutter exposure, and team lead-out trains, while dynamic mid-race storm fronts shift cloud cover, rainfall, and tarmac puddle wetness continuously.
+- **Grand Tour, Ghost Pacers, Structured Workouts & Telemetry**: Supports a 6-stage Mini Grand Tour with 4 classification jerseys (Yellow GC, Green Points, Polka KOM, Red Combative) and stage-to-stage recovery fatigue, 3D holographic Ghost Pacers (Personal Best / Target Time / Leaderboard), live 10-language DS Team Radio, structured `.ZWO`/`.MRC`/`.ERG` workouts inside the peloton, Web Bluetooth trainers/sensors (`FTMS`, `CPS`, `CSC`, `HRS`) + Gamepad input, and standard `.FIT` v2.0 / TCX v2 / RFC-4180 CSV telemetry exports.
+
+---
+
+## 5. References (28 Peer-Reviewed & Empirical Sources)
 
 1. Martin, J. C., Milliken, D. L., Cobb, J. E., McFadden, K. L., & Coggan, A. R. (1998). Validation of a mathematical model for road cycling power. *Journal of Applied Biomechanics*, 14(3), 276–291.
 2. Bassett, D. R., Kyle, C. R., Passfield, L., Broker, J. P., & Burke, E. R. (1999). Comparing cycling world hour records, 1967–1996: modeling with empirical data. *Medicine & Science in Sports & Exercise*, 31(11), 1665–1676.
