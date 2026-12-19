@@ -27,6 +27,8 @@ English | [简体中文](./README.zh-CN.md)
 | **Wind, Headwind & Crosswind Yaw Calculator** | [wattflow.cc/cycling-wind-calculator/](https://wattflow.cc/cycling-wind-calculator/) | [中文版](https://wattflow.cc/zh-cn/cycling-wind-calculator/) |
 | **GPX Course Pacing & Iso-NP Split Planner** | [wattflow.cc/gpx-pacing-calculator/](https://wattflow.cc/gpx-pacing-calculator/) | [中文版](https://wattflow.cc/zh-cn/gpx-pacing-calculator/) |
 | **3D Aero Yaw & Wind Tunnel Lab** | [wattflow.cc/aero-yaw-wind-tunnel/](https://wattflow.cc/aero-yaw-wind-tunnel/) | [中文版](https://wattflow.cc/zh-cn/aero-yaw-wind-tunnel/) |
+| **Cycling Physics Lab (Aero vs Weight)** | [wattflow.cc/cycling-physics-lab/](https://wattflow.cc/cycling-physics-lab/) | [中文版](https://wattflow.cc/zh-cn/cycling-physics-lab/) |
+| **250 m Velodrome & Hour Record Calculator** | [wattflow.cc/velodrome-hour-record-calculator/](https://wattflow.cc/velodrome-hour-record-calculator/) | [中文版](https://wattflow.cc/zh-cn/velodrome-hour-record-calculator/) |
 | **3D AI Peloton Race Lab (Watch & Ride)** | [wattflow.cc/race-beta/](https://wattflow.cc/race-beta/) | [中文版](https://wattflow.cc/race-beta/?lang=zh-CN) |
 
 **Available in 10 Languages**:
@@ -37,10 +39,10 @@ English | [简体中文](./README.zh-CN.md)
 ## ✨ What Makes WattFlow Different
 
 - **Field-Validated Cycling Physics**: Built on the **Martin et al. (1998)** steady-state road cycling power equation ($R^2 = 0.97$, SEE = 2.7 W) and 28 peer-reviewed cycling aerodynamics, rolling resistance, drivetrain, and drafting studies — including wet-road rolling & un-drafted spray drag.
-- **Live Interactive 3D Rider, Wind Tunnel & Performance Labs**: Watch a 3D cyclist (and multi-rider pelotons / rotating pacelines) update in real time with your riding posture, helmet, frame, rim depth, wind direction, road surface, and weather — plus an interactive **3D Aero Wind-Tunnel Lab** (0°–20° yaw sweep & 105% rule check), **GPX Course Pacing Lab** (Iso-NP variable power optimizer with printable stem stickers), interactive Power-vs-Speed / Gradient curves, and 1-click Setup A vs B comparisons.
+- **Live Interactive 3D Rider, Wind Tunnel & Performance Labs**: Watch a 3D cyclist (and multi-rider pelotons / rotating pacelines) update in real time with your riding posture, helmet, frame, rim depth, wind direction, road surface, and weather — plus an interactive **3D Aero Wind-Tunnel Lab** (0°–20° yaw sweep & 105% rule check), **GPX Course Pacing Lab** (Iso-NP variable power optimizer with printable stem stickers), **Drivetrain Cadence & Tire Pressure Matrix**, **CP / W′ Curve Fitter & Race Fueling Planner**, **5-Experiment Physics Academy**, and **250 m Indoor Velodrome Hour Record Lab**.
 - **Peloton, Paceline & Crosswind Echelon Drafting**: Simulates wake shelter in the apparent-wind frame — including echelon formation in crosswinds and riders pushed to the gutter.
 - **Breakpoint Tire Pressure & 105% Wheel Rule**: Models casing hysteresis plus real-road vibration (impedance) losses above the breakpoint pressure, and checks rim/tire width against the Rule of 105.
-- **Built-In 3D AI Peloton Race Lab**: Watch emergent 30-rider AI tactics or ride yourself (keyboard virtual power, Gamepad, or Web Bluetooth FTMS/CPS/CSC/HRS smart trainers & sensors with 0-RPM corner cutoff) across 7 original multi-terrain courses (`Harborfront Crit`, `Crestline Punch`, `Riviera Coast Classic`, `Gale Causeway`, `Oldstone Sectors`, `Skyline Summit`, `Crimson Mesa Canyon`) with a 6-stage Mini Grand Tour (4 classification jerseys), holographic Ghost Pacers, live 10-language DS Team Radio, structured `.ZWO`/`.MRC` ERG workouts, dynamic mid-race weather fronts, and `.FIT` / TCX / CSV telemetry export.
+- **Built-In 3D AI Peloton Race Lab & Indoor Velodrome**: Watch emergent 30-rider AI tactics or ride yourself (keyboard virtual power, Gamepad, or Web Bluetooth FTMS/CPS/CSC/HRS smart trainers & sensors with 0-RPM corner cutoff) across multi-terrain road courses and a banked 250 m timber velodrome — featuring a 6-stage Mini Grand Tour (4 classification jerseys), 4-rider Squad Tactics & Voice DS, Career Garage, Daily Global Challenge, holographic Ghost Pacers, 10-language DS Team Radio, 14 structured `.ZWO`/`.MRC` ERG workouts, 5-beat Race Chronicles, Replay & Highlights, WCAG AA colorblind/high-contrast palettes, and `.FIT` / TCX / CSV telemetry export.
 - **Free-Watt Tips, Shareable Setups & 10 Languages**: Instantly ranks which equipment or posture changes save the most watts, copies compact direct setup links, and supports 10 full languages plus Metric & US/Imperial units.
 
 ---
@@ -71,7 +73,7 @@ Baseline rider: **175 cm / 70 kg**, **7.8 kg** road bike, **28 mm** race tires (
 | **40 km/h** | 309 W | 215 W (−30%) | 219 W (−29%) | 119 W (−61%) |
 | **45 km/h** | 429 W | 296 W (−31%) | 302 W (−30%) | 159 W (−63%) |
 
-👉 See full charts (Climbing W/kg & VAM, Tire Pressure & Crr, CdA Setups, Wind & Crosswind Yaw, Iso-NP GPX Pacing, and 0°–20° Wheel Yaw Sweeps) in **[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**.
+👉 See full charts (Climbing W/kg & VAM, Tire Pressure & Crr, CdA Setups, Wind & Crosswind Yaw, Iso-NP GPX Pacing, 0°–20° Wheel Yaw Sweeps, Aero vs Weight Crossover, and 250 m Velodrome Hour Record) in **[docs/BENCHMARKS.md](./docs/BENCHMARKS.md)**.
 
 ---
 

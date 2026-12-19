@@ -47,10 +47,12 @@ Where:
 
 ---
 
-## 3. Iso-NP Course Pacing & 3D Aero Yaw Wind Tunnel
+## 3. Performance Labs & 250 m Indoor Velodrome Physics
 
 - **Iso-NP Variable Power Optimizer (`/gpx-pacing-calculator/`)**: Parses local `.gpx` routes entirely client-side, smooths elevation noise, and solves for the fastest segment-by-segment power distribution under a fixed **Normalized Power** constraint ($\mathrm{NP} = (\frac{1}{T}\int P(t)^4\,dt)^{1/4}$), pushing harder on steep slow climbs/headwinds and easing on high-speed descents where aerodynamic drag scales with $v^3$.
 - **Apparent-Wind Yaw Sweep & 105% Rule (`/aero-yaw-wind-tunnel/`)**: Evaluates $\mathrm{CdA}(\beta)$ from $-20^\circ$ to $+20^\circ$ apparent yaw alongside real-time 3D CFD-style streamlines, Karman wake vortices, deep-rim sail-effect thrust, and the Poertner 105% external-rim-to-mounted-tire width check.
+- **Drivetrain Cadence, Tire Pressure Matrix, CP/W′ Fitter & Physics Academy (`/cycling-physics-lab/`)**: Computes full chainring × cassette cadence matrices, 5×5 surface × tire-width breakpoint pressure matrices, 2-parameter OLS Critical Power ($CP$) & $W'$ power-duration curves synced with Race Lab, heat-adjusted carbohydrate/fluid/sodium race nutrition plans, and live Weight-vs-Aero crossover curves.
+- **250 m Banked Timber Velodrome (`/velodrome-hour-record-calculator/`)**: Models an exact 250.000 m clothoid-eased oval with $13^\circ \to 42^\circ$ Hermite banking, lateral path-length elongation ($1 + \kappa d \cos\alpha$), centripetal G-load rolling-resistance amplification, energy-conserving banking-dive slingshot acceleration ($\Delta \mathrm{KE} = m g \Delta h$), fixed-gear cadence efficiency, and Sea-Level (0 m) vs. Highland (1,850 m) air density advantages.
 
 ---
 

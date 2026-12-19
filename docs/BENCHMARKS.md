@@ -133,3 +133,39 @@ Effective $\mathrm{CdA}(\beta)$ and required wattage at 40 km/h ground speed (70
 | **80 mm TT Deep (30 ext / 25c)** | 1.11 ✓ | 0.316 (302 W) | 0.309 (300 W) | **0.308 (305 W)** | 0.311 (315 W) |
 
 *Note: Pairing a 28 mm tire with an older narrow 24 mm 65 mm rim (ratio 0.87) loses 4–5 W compared with a wide modern rim, erasing the depth gain over a wide 50 mm wheelset.*
+
+---
+
+## 9. Weight (−1.0 kg) vs. Aero (−0.021 m² CdA) Crossover per 10 km
+
+Interactive tool: [wattflow.cc/cycling-physics-lab/](https://wattflow.cc/cycling-physics-lab/)
+
+Compares dropping bike weight from 7.8 kg to 6.8 kg against an aero upgrade package (aero frame + aero helmet + 65 mm wide rims + overshoes) for a 70 kg rider:
+
+| Grade (10 km) | Base @ 250 W | 250 W · −1 kg | 250 W · Aero | 350 W · −1 kg | 350 W · Aero |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **0%** | 37.1 km/h | −0.5 s | **−20.3 s (Aero)** | −0.4 s | **−18.2 s (Aero)** |
+| **2%** | 28.7 km/h | −5.3 s | **−18.3 s (Aero)** | −3.4 s | **−17.0 s (Aero)** |
+| **4%** | 21.6 km/h | −13.1 s | **−13.7 s (Aero)** | −8.4 s | **−14.2 s (Aero)** |
+| **6%** | 16.6 km/h | **−22.2 s (Weight)** | −9.2 s | **−14.6 s (Weight)** | −10.6 s |
+| **8%** | 13.1 km/h | **−31.2 s (Weight)** | −6.1 s | **−21.1 s (Weight)** | −7.7 s |
+| **10%** | 10.8 km/h | **−39.8 s (Weight)** | −4.2 s | **−27.5 s (Weight)** | −5.5 s |
+
+*Crossover grade: **~4.1%** at 250 W, rising to **~5.2%** at 350 W because aerodynamic drag scales with $v^3$.*
+
+---
+
+## 10. 250 m Indoor Velodrome Hour Record: Sea Level (0 m) vs. Highland (1,850 m)
+
+Interactive tool: [wattflow.cc/velodrome-hour-record-calculator/](https://wattflow.cc/velodrome-hour-record-calculator/)
+
+Aero track TT setup ($\mathrm{CdA} = 0.240\text{ m}^2$, smooth indoor surface, 25 °C, 40% RH, zero wind) with optimal 14T fixed gear targeting 100 rpm cadence:
+
+| Hour Power | Sea Level 0 m (250 m Lap) | Highland 1,850 m (250 m Lap) | Altitude Gain | Fixed Gear @ 100 rpm |
+| :--- | :--- | :--- | :--- | :--- |
+| **280 W** | 43.33 km (20.77 s) | **46.58 km** (19.32 s) | **+3.25 km** | 52×14 (100″) |
+| **320 W** | 45.43 km (19.81 s) | **48.85 km** (18.42 s) | **+3.42 km** | 54×14 (103″) |
+| **360 W** | 47.36 km (19.00 s) | **50.93 km** (17.67 s) | **+3.57 km** | 57×14 (109″) |
+| **400 W** | 49.15 km (18.31 s) | **52.86 km** (17.03 s) | **+3.71 km** | 59×14 (113″) |
+| **440 W** | 50.82 km (17.71 s) | **54.67 km** (16.46 s) | **+3.85 km** | 61×14 (117″) |
+| **480 W** | 52.39 km (17.18 s) | **56.36 km** (15.97 s) | **+3.97 km** | 63×14 (121″) |
